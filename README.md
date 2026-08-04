@@ -21,9 +21,6 @@
 	<a href="#-available-scripts"><img src="https://img.shields.io/badge/RUN-SCRIPTS-A855F7?style=for-the-badge&logo=files&logoColor=white&labelColor=7E22CE" alt="Scripts" /></a>
 </p>
 
-## lottery-ticket — README
-
-Small frontend lottery app where users generate random digit tickets and check if they meet a winning condition.
 
 ## Table of Contents
 
